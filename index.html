@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080b12" />
+  <meta name="description" content="Frontend developer portfolio — loyihalar, ko‘nikmalar va aloqa." />
+  <title>Asadillo — Frontend Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Bosh sahifaga qaytish">
+      <span class="brand-mark">A<span>.</span></span>
+      <span class="brand-name">PORTFOLIO<span>_2026</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Asosiy navigatsiya">
+      <a href="#about">Men haqimda</a>
+      <a href="#projects">Loyihalar <span class="nav-count">09</span></a>
+      <a href="#skills">Ko‘nikmalar</a>
+      <a class="nav-contact" href="#contact">Bog‘lanish <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> SALOM, PORTFOLIOMGA XUSH KELIBSIZ</div>
+        <p class="hero-kicker">MEN — <span>FRONTEND DEVELOPER</span></p>
+        <h1>[ISMINGIZ]<br /><span class="gradient-text">[FAMILIYANGIZ]</span></h1>
+        <p class="hero-description">[O‘ZINGIZ HAQINGIZDA QISQACHA: NIMA BILAN SHUG‘ULLANASIZ, NIMAGA QIZIQASIZ VA QANDAY SAYTLAR YARATASIZ?]</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Loyihalarni ko‘rish <span>↘</span></a>
+          <a class="button button-quiet" href="#contact">Men bilan bog‘lanish <span>↗</span></a>
+        </div>
+        <div class="hero-footnote"><span class="mono">01 / 04</span><span class="hero-line"></span><span>G‘OYADAN ISHLAYDIGAN MAHSULOTGACHA</span></div>
+      </div>
+
+      <div class="hero-visual" aria-label="Profil rasmi uchun joy">
+        <div class="visual-orbit orbit-one"></div>
+        <div class="visual-orbit orbit-two"></div>
+        <div class="visual-card">
+          <div class="visual-card-top"><span>PROFILE / 001</span><span class="live-indicator">● ONLINE</span></div>
+          <div class="avatar-placeholder"><span class="avatar-plus">＋</span><span>SURATINGIZNI<br />SHU YERGA QO‘YING</span></div>
+          <div class="visual-card-bottom"><span>[ISMINGIZ]</span><span>[SHAHAR / DAVLAT]</span></div>
+        </div>
+        <div class="floating-chip chip-code"><span class="chip-icon">{ }</span><span>Clean code<br /><b>Always</b></span></div>
+        <div class="floating-chip chip-ui"><span class="chip-icon">✳</span><span>UI / UX<br /><b>Focused</b></span></div>
+        <div class="visual-caption">CREATIVE MIND<br />BUILDING FOR WEB<span>✦</span></div>
+      </div>
+
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span> PASTGA SURING</a>
+    </section>
+
+    <section class="about section-wrap section-space" id="about">
+      <div class="section-heading">
+        <p class="section-index">01 — TANISHUV</p>
+        <h2>Men <span class="gradient-text">haqimda.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-lead">
+          <span class="large-quote">“</span>
+          <p>Men web dasturlashga qiziqadigan va zamonaviy saytlar yaratishni yoqtiradigan Frontend dasturchiman. HTML, CSS, JavaScript, Bootstrap va React kabi texnologiyalar bilan ishlayman. Turli xil web-saytlar, internet-do‘konlar va qiziqarli mini-o‘yinlar yaratish ustida ishlayman. Maqsadim — bilim va tajribamni yanada oshirib, professional Frontend dasturchi bo‘lish hamda foydalanuvchilar uchun qulay va zamonaviy loyihalar yaratish.</p>
+        </div>
+        <div class="about-details">
+          <div class="detail-row"><span>ISM-FAMILIYA</span><b>Rasulov Asadillo</b></div>
+          <div class="detail-row"><span>YO‘NALISH</span><b>FRONTEND DEVELOPER</b></div>
+          <div class="detail-row"><span>JOYLASHUV</span><b>Andijon, O'zbekiston</b></div>
+          <div class="detail-row"><span>EMAIL</span><b>rasulovasadillo31@gmail.com</b></div>
+          <div class="detail-row"><span>HOZIRGI HOLAT</span><b>O‘QIYAPMAN</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-wrap section-space" id="projects">
+      <div class="section-heading projects-heading">
+        <div><p class="section-index">02 — TANLANGAN ISHLAR</p><h2>So‘nggi <span class="gradient-text">loyihalar.</span></h2></div>
+        <p class="section-aside">G‘oyalar, tajribalar va<br />amaliy ishlar to‘plami.</p>
+      </div>
+      <div class="project-toolbar">
+        <div class="filter-group" role="group" aria-label="Loyihalarni filtrlash">
+          <button class="filter-button active" data-filter="all" type="button">Barchasi <span>09</span></button>
+          <button class="filter-button" data-filter="website" type="button">Web saytlar</button>
+          <button class="filter-button" data-filter="game" type="button">O‘yinlar</button>
+        </div>
+        <span class="project-total mono" id="projectTotal">09 TA LOYIHA</span>
+      </div>
+
+      <div class="project-grid" id="projectGrid">
+        <article class="project-card" data-category="website">
+          <a class="project-preview preview-pizza" href="https://dodopizzaa.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Pizza Nova loyihasini ochish">
+            <span class="preview-label">FOOD / E-COMMERCE</span><span class="pizza-graphic">P<span>i</span>zza<span class="pizza-star">✳</span></span><span class="preview-bottom">FRESH. FAST. DELICIOUS.</span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>01 / WEBSITE</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Pizza Nova</h3><a href="https://dodopizzaa.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Pizza Nova saytini ko‘rish">↗</a></div>
+          <p class="project-description">Pizza menyusi, mahsulotlar va savatcha bilan restoran sayti.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card" data-category="website">
+          <a class="project-preview preview-gallery" href="https://rasmlarjoylashuchunsayt.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Media Gallery loyihasini ochish">
+            <span class="preview-label">PERSONAL / MEDIA</span><span class="gallery-shapes"><i></i><i></i><i></i><i></i></span><span class="gallery-word">MEMORIES<br /><b>LIVE HERE.</b></span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>02 / WEBSITE</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Media Gallery</h3><a href="https://rasmlarjoylashuchunsayt.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Media Gallery saytini ko‘rish">↗</a></div>
+          <p class="project-description">Rasm va videolarni yuklash hamda ko‘rish uchun shaxsiy galereya.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card" data-category="game">
+          <a class="project-preview preview-mini" href="https://oyinlarasadillo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Mini O‘yinlar loyihasini ochish">
+            <span class="preview-label">ARCADE / COLLECTION</span><span class="mini-icons"><i>✦</i><i>◈</i><i>▣</i></span><span class="mini-word">MINI<br />O‘YINLAR<span>!</span></span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>03 / GAME</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Mini O‘yinlar</h3><a href="https://oyinlarasadillo.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Mini O‘yinlar saytini ko‘rish">↗</a></div>
+          <p class="project-description">Bir sahifada jamlangan klassik arcade mini-o‘yinlar to‘plami.</p>
+          <div class="project-tags"><span>JavaScript</span><span>CSS</span><span>Canvas</span></div>
+        </article>
+
+        <article class="project-card" data-category="website">
+          <a class="project-preview preview-ozon" href="https://osonoson.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="OZON loyihasini ochish">
+            <span class="preview-label">MARKETPLACE / SHOP</span><span class="ozon-logo">OZ<span>O</span>N</span><span class="ozon-caption">MILLION PRODUCTS.<br />ONE PLACE.</span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>04 / WEBSITE</span><span>2026</span></div>
+          <div class="project-title-row"><h3>OZON Marketplace</h3><a href="https://osonoson.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="OZON saytini ko‘rish">↗</a></div>
+          <p class="project-description">Katalog, kategoriyalar, mahsulotlar va savatchaga ega do‘kon interfeysi.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card" data-category="website">
+          <a class="project-preview preview-apple" href="https://olmacom.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Apple Store loyihasini ochish">
+            <span class="preview-label">TECH / LANDING PAGE</span><span class="apple-mark">●</span><span class="apple-word">Think<br /><b>different.</b></span><span class="apple-caption">PRODUCT SHOWCASE</span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>05 / WEBSITE</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Apple Store UI</h3><a href="https://olmacom.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Apple Store saytini ko‘rish">↗</a></div>
+          <p class="project-description">Apple mahsulotlari uchun zamonaviy, mahsulotga yo‘naltirilgan landing sahifa.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card" data-category="website">
+          <a class="project-preview preview-samsung" href="https://samsunh.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Samsung loyihasini ochish">
+            <span class="preview-label">TECH / E-COMMERCE</span><span class="samsung-word">SAMSUNG</span><span class="samsung-circle"></span><span class="samsung-caption">DO WHAT YOU CAN'T.</span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>06 / WEBSITE</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Samsung Store UI</h3><a href="https://samsunh.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Samsung saytini ko‘rish">↗</a></div>
+          <p class="project-description">Elektronika mahsulotlari va kategoriyalari uchun do‘kon sahifasi.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card" data-category="game">
+          <a class="project-preview preview-arcade" href="https://5oyin.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Arcade 5X loyihasini ochish">
+            <span class="preview-label">GAMES / ARCADE</span><span class="arcade-number">5<span>X</span></span><span class="arcade-word">ARCADE<br />ZONE</span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>07 / GAME</span><span>2026</span></div>
+          <div class="project-title-row"><h3>ARCADE 5X</h3><a href="https://5oyin.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="ARCADE 5X saytini ko‘rish">↗</a></div>
+          <p class="project-description">Beshta klassik o‘yin, boshqaruv elementlari va natijalar paneli.</p>
+          <div class="project-tags"><span>JavaScript</span><span>Canvas</span><span>CSS</span></div>
+        </article>
+
+        <article class="project-card" data-category="website">
+          <a class="project-preview preview-lambo" href="https://lamborg.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Lamborghini loyihasini ochish">
+            <span class="preview-label">AUTOMOTIVE / SHOWCASE</span><span class="lambo-lines"></span><span class="lambo-word">LAMBOR<br /><b>GHINI.</b></span><span class="lambo-caption">FEEL THE POWER</span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>08 / WEBSITE</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Lamborghini</h3><a href="https://lamborg.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Lamborghini saytini ko‘rish">↗</a></div>
+          <p class="project-description">Sport avtomobillar brendi uchun vizual landing va model taqdimoti.</p>
+          <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+
+        <article class="project-card" data-category="game">
+          <a class="project-preview preview-block" href="https://blockblastgamea.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Block Blast loyihasini ochish">
+            <span class="preview-label">PUZZLE / GAME</span><span class="block-board"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="block-word">BLOCK<br /><b>BLAST</b></span><span class="preview-arrow">↗</span>
+          </a>
+          <div class="project-meta"><span>09 / GAME</span><span>2026</span></div>
+          <div class="project-title-row"><h3>Block Blast</h3><a href="https://blockblastgamea.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="Block Blast saytini ko‘rish">↗</a></div>
+          <p class="project-description">Bloklarni joylashtirib, qator va ustunlarni to‘ldirishga asoslangan puzzle o‘yini.</p>
+          <div class="project-tags"><span>JavaScript</span><span>CSS</span><span>Game Logic</span></div>
+        </article>
+      </div>
+      <p class="projects-note"><span>✳</span> Yangi loyihalar qo‘shilgani sari bu bo‘limni yangilab boring.</p>
+    </section>
+
+    <section class="skills section-wrap section-space" id="skills">
+      <div class="section-heading">
+        <p class="section-index">03 — ASBOBLARIM</p>
+        <h2>Texnologiya va <span class="gradient-text">ko‘nikmalar.</span></h2>
+      </div>
+      <p class="skills-intro">Ish jarayonida foydalanadigan texnologiyalarim va vositalarim.</p>
+      <div class="skills-layout">
+        <div class="skill-group"><div class="skill-group-title"><span>01</span><h3>Asosiy texnologiyalar</h3></div><div class="skill-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Sass</span></div></div>
+        <div class="skill-group"><div class="skill-group-title"><span>02</span><h3>Framework & UI</h3></div><div class="skill-list"><span>React</span><span>Bootstrap</span><span>Tailwind CSS</span><span>DaisyUI</span><span>React Bits</span></div></div>
+        <div class="skill-group"><div class="skill-group-title"><span>03</span><h3>Kutubxonalar</h3></div><div class="skill-list"><span>jQuery</span><span>Owl Carousel</span><span>Swiper.js</span></div></div>
+        <div class="skill-group"><div class="skill-group-title"><span>04</span><h3>Vositalar</h3></div><div class="skill-list"><span>Git</span><span>GitHub</span></div></div>
+      </div>
+      <p class="skills-hint">Maslahat: o‘zingiz eng yaxshi biladigan texnologiyalarni birinchi o‘ringa qo‘ying, hali o‘rganayotganlaringizni esa “O‘rganish jarayonida” deb belgilang.</p>
+    </section>
+
+    <section class="contact section-wrap section-space" id="contact">
+      <div class="contact-panel">
+        <div class="contact-glow"></div>
+        <div class="contact-content">
+          <p class="section-index">04 — ALOQA</p>
+          <h2>Birgalikda nimadir<br /><span class="gradient-text">ajoyib yarataylik.</span></h2>
+          <p class="contact-description">Hamkorlik qilish, yangi loyihalar bo‘yicha takliflar bildirish yoki savollaringiz bo‘lsa, men bilan Telegram yoki GitHub orqali bog‘lanishingiz mumkin. Har qanday qiziqarli taklif va yangi loyihalar bo‘yicha hamkorlikka ochiqman. Siz bilan ishlashdan mamnun bo‘laman!</p>
+          <a class="button button-primary contact-button" href="mailto:rasulovasadillo31@gmail.com">Email orqali yozish <span>↗</span></a>
+        </div>
+        <div class="contact-side">
+          <span class="contact-side-label">SIZNI QAYERDAN TOPISH MUMKIN</span>
+          <a href="https://t.me/AsadiIlo" target="_blank" rel="noopener noreferrer"><span>TELEGRAM</span><b>@AsadiIlo ↗</b></a>
+          <a href="https://github.com/rasulovasadillo31-jpg" target="_blank" rel="noopener noreferrer"><span>GITHUB</span><b>rasulovasadillo31-jpg ↗</b></a>
+          <div class="contact-email"><span>EMAIL</span><b>rasulovasadillo31@gmail.com</b></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">A<span>.</span></span><span class="brand-name">PORTFOLIO<span>_2026</span></span></a>
+    <p>© <span id="year"></span> Asadillo. Barcha huquqlar himoyalangan.</p>
+    <a class="back-top" href="#home">YUQORIGA ↑</a>
+  </footer>
+</body>
+</html>
